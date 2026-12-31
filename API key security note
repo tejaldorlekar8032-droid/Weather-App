@@ -1,0 +1,9 @@
+### API Key Security Note 🔐
+
+I protect my API key by storing it in a separate `.env` file instead of writing it directly in the Python code.
+
+I use the `python-dotenv` library to load the API key securely into my application.
+
+I have added `.env` to the `.gitignore` file to prevent it from being uploaded to GitHub.
+
+I never share my API key publicly or include it in screenshots or project documentation.
